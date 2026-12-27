@@ -1,6 +1,10 @@
-.venv/
-venv/
-__pycache__/
-*.pyc
-.pytest_cache/
-.idea/
+# pycharm
+.idea
+
+# python
+.venv
+__pycache__
+
+# allure
+allure-results
+allure-report
