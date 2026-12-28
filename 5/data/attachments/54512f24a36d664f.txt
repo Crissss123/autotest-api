@@ -1,0 +1,24 @@
+INFO     HTTP_CLIENT:event_hooks.py:28 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:28 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:28 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:28 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:28 Make POST request to http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:28 Make GET request to http://localhost:8000/api/v1/exercises?courseId=f15c4aa6-9061-4144-88b0-f0a487cb46d7
+INFO     HTTP_CLIENT:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/exercises?courseId=f15c4aa6-9061-4144-88b0-f0a487cb46d7
+INFO     BASE_ASSERTIONS:base.py:21 Check that response status code equals to 200
+INFO     Exercises_ASSERTIONS:exercises.py:129 Get exercises response
+INFO     BASE_ASSERTIONS:base.py:67 Check that length of "courses" equals to 1
+INFO     Exercises_ASSERTIONS:exercises.py:109 Exercise
+INFO     BASE_ASSERTIONS:base.py:38 Check that "id" equals to 30cc80f8-a35d-44db-9d00-de555823ed2f
+INFO     BASE_ASSERTIONS:base.py:38 Check that "title" equals to Skin side by two. Car affect couple north including matter with.
+Exactly guy environmental thought either little. Course also for ready run grow.
+INFO     BASE_ASSERTIONS:base.py:38 Check that "course_id" equals to f15c4aa6-9061-4144-88b0-f0a487cb46d7
+INFO     BASE_ASSERTIONS:base.py:38 Check that "max_score" equals to 83
+INFO     BASE_ASSERTIONS:base.py:38 Check that "min_score" equals to 1
+INFO     BASE_ASSERTIONS:base.py:38 Check that "description" equals to Item throughout mouth wonder thousand. Population receive goal. Clearly important staff figure too stop.
+INFO     BASE_ASSERTIONS:base.py:38 Check that "estimated_time" equals to 1 weeks

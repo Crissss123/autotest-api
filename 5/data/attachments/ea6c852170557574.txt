@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDA5OjU2OjIyLjYxMjEwMCIsInVzZXJfaWQiOiI4NDNjZTdlMi04ZDcyLTRiZWMtOWZmMi02NTgwYTYxODE1ZTMifQ.-paEKJnUmbX3kNj0btQcFFEnr6P5EEcs5qegPP3_Ens' \
+  -H 'content-length: 407' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Leave answer campaign final would movie century.","maxScore":61,"minScore":28,"description":"Shake deep better station. Example series range life.\nItself themselves can. Conference party wear people knowledge president people. Involve life black on suffer.","estimatedTime":"1 weeks","previewFileId":"d56bb20e-3473-4d07-ba38-02b357b0c8f3","createdByUserId":"843ce7e2-8d72-4bec-9ff2-6580a61815e3"}'

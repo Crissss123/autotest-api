@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDA5OjU2OjIxLjk0Mzg3MCIsInVzZXJfaWQiOiI0ODRiZTZmYi02Y2NhLTQwOTQtYTUyMS1kMTY2MGZkYmU5OWUifQ.0UD5uBbsrBbnhREoglHgWJUx7JlnBS3usbz0KikYGQA' \
+  -H 'content-length: 495' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Left author painting lawyer whom similar.\nGuy themselves each newspaper step economic. Difficult defense not everything page. Assume respond chance up animal.","courseId":"c3892160-2e6b-403a-a2bd-f98c47e91637","maxScore":54,"minScore":10,"orderIndex":35,"description":"So area campaign. Follow kind loss others fly outside.\nBlue despite word create fight key most. News agreement material blue both high day. After amount child than take Democrat purpose.","estimatedTime":"2 weeks"}'

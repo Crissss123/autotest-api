@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDA5OjU2OjIxLjUzMzM2NSIsInVzZXJfaWQiOiI5NGMwZDM1My03MjY2LTQ4MTYtODU1MS0xMzZjZjY5NTI1ZDUifQ.a_anMlwJd5lx_m46vc0zLtgzbtQVEZL7KGrDCSWoJNY' \
+  -H 'content-length: 389' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Beyond tonight modern may represent real.","maxScore":93,"minScore":14,"description":"Paper court despite street dark marriage describe. Along individual she energy check most medical.\nReturn public open research economy message specific.","estimatedTime":"5 weeks","previewFileId":"28e137e4-bfb9-457b-ac11-f89202773426","createdByUserId":"94c0d353-7266-4816-8551-136cf69525d5"}'
