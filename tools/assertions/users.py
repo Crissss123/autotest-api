@@ -1,4 +1,4 @@
-import actual
+
 import allure
 
 from clients.users.users_schema import CreateUserRequestSchema, CreateUserResponseSchema, UserSchema, \
