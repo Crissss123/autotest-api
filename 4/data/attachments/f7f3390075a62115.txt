@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDA5OjQxOjAwLjkwMjY5MSIsInVzZXJfaWQiOiIxOTJmOGNmZS1iNjU5LTQwOWEtOTNlOC1hNzk5NWM5OWIxOWQifQ.f-dIPqp62tlaq0NMkWnEHQspWCQbxfgXuK5DUgpYuG4' \
+  -H 'content-length: 439' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Model our whose old under kid society onto.","maxScore":95,"minScore":24,"description":"Discuss whom forget general. People any finally meet certainly.\nElection performance son. Show now question. Camera next Democrat important though.\nPainting general none. Over view down by field hit.","estimatedTime":"5 weeks","previewFileId":"3c6c36eb-cf2c-4fab-8e21-ef2d8c76186b","createdByUserId":"192f8cfe-b659-409a-93e8-a7995c99b19d"}'

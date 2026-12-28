@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/73a6032e-5356-40d1-a6a6-c02b5df93249' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDA5OjQxOjAwLjAzOTMwMyIsInVzZXJfaWQiOiIwZGU3ZmVjNy05ZDM2LTQwMzMtYWRmNi0xZjBkZTRiZmY1YzEifQ.ozKP5T8yu_7izoMjra2v_Y84sqeYqrLKUmlT4vlh7Ss' \
+  -H 'content-length: 313' \
+  -H 'content-type: application/json' \
+  -d '{"title":"When keep truth see agree your.","maxScore":77,"minScore":8,"description":"Watch bank hand nature price until. Form fund Congress control poor.\nJob clear stop can mission back. Experience help degree begin almost.\nJust already between up worker key. Through reality animal.","estimatedTime":"6 weeks"}'

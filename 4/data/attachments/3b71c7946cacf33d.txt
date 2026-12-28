@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDA5OjQxOjAyLjE3MTE2NiIsInVzZXJfaWQiOiIzNjZmZDQ4YS1kYjBhLTQzNmQtYTQzOC1hZTcyYWUyYTM3ODkifQ.Nbwr7BZkWs9jxLklJMgZoy4f3dxc5eW7d3ry5FJUdtc' \
+  -H 'content-length: 394' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Month south finally focus development system.","maxScore":53,"minScore":22,"description":"Me purpose artist blue positive itself Mrs.\nNothing clear none reason each. Authority always tough tonight red. Avoid fire draw TV evidence forget guess.","estimatedTime":"4 weeks","previewFileId":"81a224de-a7f5-48ae-8ffc-b4bad9d366b5","createdByUserId":"366fd48a-db0a-436d-a438-ae72ae2a3789"}'
