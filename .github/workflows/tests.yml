@@ -20,7 +20,7 @@ jobs:
         uses: actions/setup-python@v7
         with:
             python-version: 3.12
-            cache: pip
+
 
       - name: Clone test server repository
         run: git clone https://github.com/Nikita-Filonov/qa-automation-engineer-api-course.git
