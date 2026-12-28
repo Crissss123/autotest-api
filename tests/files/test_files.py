@@ -51,50 +51,6 @@ class TestFiles:
 
         validate_json_schema(response.json(), response_data.model_json_schema())
 
-    @allure.tag(AllureTag.GET_ENTITY)
-    @allure.sub_suite(AllureSubSuite.GET_ENTITY)
-    @allure.title("Get file")
-    def test_get_files(self, files_client: FilesClient, function_file: FileFixture):
-        response = files_client.get_file_api(function_file.response.file.id)
-        response_data = GetFileResponseSchema.model_validate_json(response.text)
-
-        assert_status_code(response.status_code, HTTPStatus.OK)
-        assert_get_file_response(response_data, function_file.response)
-
-        validate_json_schema(response.json(), response_data.model_json_schema())
-
-    @allure.tag(AllureTag.VALIDATE_ENTITY)
-    @allure.sub_suite(AllureSubSuite.VALIDATE_ENTITY)
-    @allure.title("Create file with empty filename")
-    def test_create_file_with_empty_filename(self, files_client: FilesClient):
-        request = CreateFileRequestSchema(filename="", upload_file=settings.test_data.image_png_file)
-        response = files_client.create_file_api(request)
-        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
-
-        # Проверка, что код ответа соответствует ожиданиям (422 - Unprocessable Entity)
-        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_ENTITY)
-        # Проверка, что ответ API соответствует ожидаемой валидационной ошибке
-        assert_create_file_with_empty_filename_response(response_data)
-
-        # Дополнительная проверка структуры JSON
-        validate_json_schema(response.json(), response_data.model_json_schema())
-
-    @allure.tag(AllureTag.VALIDATE_ENTITY)
-    @allure.sub_suite(AllureSubSuite.VALIDATE_ENTITY)
-    @allure.title("Create file with empty directory")
-    def test_create_file_with_empty_directory(self, files_client: FilesClient):
-        request = CreateFileRequestSchema(directory="", upload_file=settings.test_data.image_png_file)
-        response = files_client.create_file_api(request)
-        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
-
-        # Проверка, что код ответа соответствует ожиданиям (422 - Unprocessable Entity)
-        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_ENTITY)
-        # Проверка, что ответ API соответствует ожидаемой валидационной ошибке
-        assert_create_file_with_empty_directory_response(response_data)
-
-        # Дополнительная проверка структуры JSON
-        validate_json_schema(response.json(), response_data.model_json_schema())
-
     @allure.tag(AllureTag.DELETE_ENTITY)
     @allure.sub_suite(AllureSubSuite.DELETE_ENTITY)
     @allure.title("Delete file")
@@ -118,9 +74,52 @@ class TestFiles:
 
     @allure.tag(AllureTag.VALIDATE_ENTITY)
     @allure.sub_suite(AllureSubSuite.VALIDATE_ENTITY)
+    @allure.title("Create file with empty filename")
+    def test_create_file_with_empty_filename(self, files_client: FilesClient):
+        request = CreateFileRequestSchema(filename="", upload_file=settings.test_data.image_png_file)
+        response = files_client.create_file_api(request)
+        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
+
+        # Проверка, что код ответа соответствует ожиданиям (422 - Unprocessable Entity)
+        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_ENTITY)
+        # Проверка, что ответ API соответствует ожидаемой валидационной ошибке
+        assert_create_file_with_empty_filename_response(response_data)
+
+        # Дополнительная проверка структуры JSON
+        validate_json_schema(response.json(), response_data.model_json_schema())
+    @allure.tag(AllureTag.VALIDATE_ENTITY)
+    @allure.sub_suite(AllureSubSuite.VALIDATE_ENTITY)
+    @allure.title("Create file with empty directory")
+    def test_create_file_with_empty_directory(self, files_client: FilesClient):
+        request = CreateFileRequestSchema(directory="", upload_file=settings.test_data.image_png_file)
+        response = files_client.create_file_api(request)
+        response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
+
+        # Проверка, что код ответа соответствует ожиданиям (422 - Unprocessable Entity)
+        assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_ENTITY)
+        # Проверка, что ответ API соответствует ожидаемой валидационной ошибке
+        assert_create_file_with_empty_directory_response(response_data)
+
+        # Дополнительная проверка структуры JSON
+        validate_json_schema(response.json(), response_data.model_json_schema())
+
+    @allure.tag(AllureTag.GET_ENTITY)
+    @allure.sub_suite(AllureSubSuite.GET_ENTITY)
+    @allure.title("Get file")
+    def test_get_files(self, files_client: FilesClient, function_file: FileFixture):
+        response = files_client.get_file_api(function_file.response.file.id)
+        response_data = GetFileResponseSchema.model_validate_json(response.text)
+
+        assert_status_code(response.status_code, HTTPStatus.OK)
+        assert_get_file_response(response_data, function_file.response)
+
+        validate_json_schema(response.json(), response_data.model_json_schema())
+
+    @allure.tag(AllureTag.VALIDATE_ENTITY)
+    @allure.sub_suite(AllureSubSuite.VALIDATE_ENTITY)
     @allure.title("Get file with incorrect file id")
     def test_get_file_with_incorrect_file_id(self, files_client: FilesClient):
-        response = files_client.get_file_api(file_id="incorrect-file-id")
+        response = files_client.get_file_api("incorrect-file-id")
         response_data = ValidationErrorResponseSchema.model_validate_json(response.text)
 
         assert_status_code(response.status_code, HTTPStatus.UNPROCESSABLE_ENTITY)
