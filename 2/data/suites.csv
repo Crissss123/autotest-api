@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","246","Create file with empty filename","LMS service","2026-12-28","passed","2026-12-28","Validate entity","Files","",""
+"","246","Create file with empty directory","LMS service","2026-12-28","passed","2026-12-28","Validate entity","Files","",""
+"","9","Get file with incorrect file id","LMS service","2026-12-28","failed","2026-12-28","Validate entity","Files","",""
+"","12","Get file","LMS service","2026-12-28","passed","2026-12-28","Get entity","Files","",""
+"","258","Delete file","LMS service","2026-12-28","passed","2026-12-28","Delete entity","Files","",""
+"","246","Create file","LMS service","2026-12-28","passed","2026-12-28","Create entity","Files","",""
+"","486","Authorization Test","LMS service","2026-12-28","passed","2026-12-28","Login","Authentication","",""
