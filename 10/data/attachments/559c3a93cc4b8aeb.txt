@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDExOjE0OjI2LjkyODg2MiIsInVzZXJfaWQiOiJkZTU1MmI5NS1iMGYwLTQ0YjUtYjJkNS02MzE2MTk5MTA3Y2IifQ.ub2J6AkLOVZLuYr68z_G6_b5UWWf-p8-R2_I6j7Henw' \
+  -H 'content-length: 292' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Agency describe after little.","maxScore":76,"minScore":5,"description":"Then either under ok pretty. Party box shake fear night break accept.","estimatedTime":"6 weeks","previewFileId":"2fb8deef-5169-40ba-9a8c-c55d359eeb71","createdByUserId":"de552b95-b0f0-44b5-b2d5-6316199107cb"}'
