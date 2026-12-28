@@ -10,6 +10,8 @@ from tools.assertions.errors import assert_validation_error_response
 from tools.logger import get_logger
 
 logger = get_logger("FILES_ASSERTIONS")
+
+
 @allure.step("Check create file response")
 def assert_create_file_response(request: CreateFileRequestSchema, response: CreateFileResponseSchema):
     """
@@ -80,6 +82,7 @@ def assert_create_file_with_empty_filename_response(actual: ValidationErrorRespo
     )
     assert_validation_error_response(actual, expected)
 
+
 @allure.step("Check create file with empty directory response")
 def assert_create_file_with_empty_directory_response(actual: ValidationErrorResponseSchema):
     """
@@ -102,6 +105,7 @@ def assert_create_file_with_empty_directory_response(actual: ValidationErrorResp
     )
     assert_validation_error_response(actual, expected)
 
+
 @allure.step("Check get file with incorrect file id response")
 def assert_get_file_with_incorrect_file_id_response(actual: ValidationErrorResponseSchema):
     """
@@ -119,7 +123,7 @@ def assert_get_file_with_incorrect_file_id_response(actual: ValidationErrorRespo
                 location=["path", "file_id"],
                 message="Input should be a valid UUID, invalid character: found `i` at 1",
                 input="incorrect-file-id",
-                context={"error": "invalid character: found `i` at 1"}
+                context={"error": "invalid character: found `i` at 1"},
             )
         ]
     )
