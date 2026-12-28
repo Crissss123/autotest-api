@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEzOjA1OjU3LjU1MDU3NCIsInVzZXJfaWQiOiIwZDAzOGI2My0xNDE0LTRlYzQtYjA5Zi01Yzk3MDIyMzY5YWMifQ.7zc0nzGvGfPDXzPjC9cUyHsqerJlXMfOt80DQrG8LII' \
+  -H 'content-length: 348' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Beautiful smile price program article.","maxScore":63,"minScore":10,"description":"Particular run president cover. Skin place worker expert response. Great positive might quite finish author always.","estimatedTime":"1 weeks","previewFileId":"63a57064-4ede-4ccd-bfb3-96ab5b647821","createdByUserId":"0d038b63-1414-4ec4-b09f-5c97022369ac"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEzOjA2OjAwLjM4NDYzMyIsInVzZXJfaWQiOiJhYWIxMGI2Yi01ZjUwLTQ4MjAtOWM2Yi0xZTVmZTUwMjc1ZDMifQ.6XzCzr46pzI8FMtRClWQISTqfbPTNFKC3rJeNg0DGLE' \
+  -H 'content-length: 315' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Grow car agreement talk.","maxScore":54,"minScore":12,"description":"Once sister attack answer sister similar summer. Gun development even north her number pressure.","estimatedTime":"3 weeks","previewFileId":"f9c43e26-9cf8-477f-803d-f48df6c00a00","createdByUserId":"aab10b6b-5f50-4820-9c6b-1e5fe50275d3"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEzOjA1OjU4LjQ5NzM2OCIsInVzZXJfaWQiOiJjZmJjMjMzMi1hOTYzLTRlOTAtOWE4NC1lOWE5NmUwNTFjYjIifQ.q1cm3Y5rT3DZ0ONAXtYIzruPPlY_0wKYQf-P2ohDWag' \
+  -H 'content-length: 439' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Need dog laugh. Do organization tough election. Many she song employee interesting sell month. Happy form turn.\nVarious after book. Out various wife another. Month hard bad idea space short.","courseId":"45a2162b-830b-453c-a10d-cbc5ff08448a","maxScore":70,"minScore":4,"orderIndex":52,"description":"Chance guy air happy leave. Bad official without expert. Whether sing never company once anyone add.","estimatedTime":"7 weeks"}'

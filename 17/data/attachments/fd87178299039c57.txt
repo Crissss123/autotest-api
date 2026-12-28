@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEzOjA1OjU4LjQ5NzM2OCIsInVzZXJfaWQiOiJjZmJjMjMzMi1hOTYzLTRlOTAtOWE4NC1lOWE5NmUwNTFjYjIifQ.q1cm3Y5rT3DZ0ONAXtYIzruPPlY_0wKYQf-P2ohDWag' \
+  -H 'content-length: 377' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Morning from ground.","maxScore":66,"minScore":9,"description":"Range billion report property miss. Computer seat inside always everyone. Back strategy same trade near.\nPainting rule early federal. International movement page.","estimatedTime":"5 weeks","previewFileId":"ddcafe87-a361-4379-906a-bff2b127c317","createdByUserId":"cfbc2332-a963-4e90-9a84-e9a96e051cb2"}'

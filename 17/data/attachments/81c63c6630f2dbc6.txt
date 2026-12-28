@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEzOjA1OjU4Ljk5NDkwNSIsInVzZXJfaWQiOiJiYTcxNjAxYy1lNTBmLTQ4YjAtODA3MS05ZjRkNDdkZGRiNDAifQ.pQliiGe2DPJkAbL5SAlwq6cFn_K9-NIcNiK5ljoB1KY' \
+  -H 'content-length: 391' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Way position yes wall national.","maxScore":87,"minScore":22,"description":"Action job political fall. Boy carry marriage material. Join yet study force more after.\nCultural nearly loss school too. Onto leg available prepare he save degree.","estimatedTime":"3 weeks","previewFileId":"250abf33-f362-44f6-b5cd-41f1256eaa4e","createdByUserId":"ba71601c-e50f-48b0-8071-9f4d47dddb40"}'

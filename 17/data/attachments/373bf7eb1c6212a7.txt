@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEzOjA1OjU4LjA0Nzk5NSIsInVzZXJfaWQiOiI0MWNlNGEyNy1kZTk4LTRmZjAtYjVmYy1mZjQyZGE1ZDdjZmQifQ.k5V8Df-nSlHcB1e5_bCZnvhBRS37WK8-DDXd9_TFaas' \
+  -H 'content-length: 328' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Nature foreign protect point rich.","maxScore":65,"minScore":26,"description":"Matter sea everybody collection according attorney. Voice every need fine. Back until hundred thus.","estimatedTime":"4 weeks","previewFileId":"25d552b2-200b-4b33-8ad9-7eab872ce52e","createdByUserId":"41ce4a27-de98-4ff0-b5fc-ff42da5d7cfd"}'

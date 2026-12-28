@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEzOjA1OjU5LjQ0Mzg5MyIsInVzZXJfaWQiOiJlMGFjZDJiYy1hNDkzLTRiOTctYTA1Zi0yY2ExOTY5ZDMxYzAifQ.GHAA_k302Ezud_Ak2SWQzu91z6mYhwf-wntD3qDmvUU' \
+  -H 'content-length: 395' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Newspaper not fall stage together.","maxScore":53,"minScore":10,"description":"Open world into. During save yard late later section task.\nCultural season thank. Though bring life night imagine respond late. Down treat writer religious book big.","estimatedTime":"6 weeks","previewFileId":"9db830fb-5999-454c-9a68-46bb9b2c27f4","createdByUserId":"e0acd2bc-a493-4b97-a05f-2ca1969d31c0"}'
