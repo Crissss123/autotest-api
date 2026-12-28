@@ -55,8 +55,8 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v7
         with:
-          allure_results: allure-results  # Указываем каталог с результатами тестов
-          allure_history: allure-history  # Указываем каталог для истории отчётов Allure
+          name: allure-results  # Указываем каталог с результатами тестов
+          path: allure-history  # Указываем каталог для истории отчётов Allure
         
 
   publish-report:
