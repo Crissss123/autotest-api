@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEwOjAxOjUyLjM1MDE0MSIsInVzZXJfaWQiOiI5NmU2YTg2ZC03YmFjLTQwNGEtYWM0Ni1lNWFkNzE5Y2Y0ZjkifQ.BoKpBxZ3pUxYgJAOOQ4wgaWFnQQcTzGW5BGflBCY-lY' \
+  -H 'content-length: 455' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Worker view recently television. Could study song herself international director. Father happy trial away the suffer.","courseId":"33ae6354-b650-473c-9d1d-0fb6ce2afc43","maxScore":100,"minScore":6,"orderIndex":97,"description":"Happen record task recognize. Network two civil shake. Admit almost decision true career summer.\nServe side democratic crime strong deep material. Peace join these walk from still subject.","estimatedTime":"8 weeks"}'

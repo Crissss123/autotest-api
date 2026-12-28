@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEwOjAxOjUwLjg5OTE0MyIsInVzZXJfaWQiOiJkN2ZiZmNkZS1hMzRmLTQyYTUtYjNlOC1iNDgzMTBhZDg4NjkifQ.JCtq8BmsK2r4I9q0OkVD6lf24mxdXulmiHqpUDZ0-7E' \
+  -H 'content-length: 409' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Example near study wish.","maxScore":54,"minScore":7,"description":"Economic draw ok generation east. Your modern soldier well fish available hear.\nInformation event pass note. Society environmental sell follow. Long television tree social issue already but.","estimatedTime":"8 weeks","previewFileId":"35c21ab9-7267-46ca-bb29-ab30e3ec70a9","createdByUserId":"d7fbfcde-a34f-42a5-b3e8-b48310ad8869"}'
