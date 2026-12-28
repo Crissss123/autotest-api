@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEwOjEyOjAzLjE0NTg4MSIsInVzZXJfaWQiOiJkNGFkMWExZi1hMThhLTRhY2UtYjMwZC01ODk4NzA0NWZmYjkifQ.zzgZMrmKG8HBumtxBwpOFaqZdQJkq1LlBD2GB39CPPo' \
+  -H 'content-length: 414' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Girl cell race market task support.","maxScore":91,"minScore":13,"description":"State ability deep contain special traditional become.\nContain clear issue cover everybody risk significant. Probably lawyer arm strong. Than effect could ten responsibility economy.","estimatedTime":"10 weeks","previewFileId":"3eeaa014-e670-40e3-a485-f8be1b26aac1","createdByUserId":"d4ad1a1f-a18a-4ace-b30d-58987045ffb9"}'

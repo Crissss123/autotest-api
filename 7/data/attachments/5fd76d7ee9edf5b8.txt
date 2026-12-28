@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEwOjEyOjA2LjQzODc3MiIsInVzZXJfaWQiOiIxZDdiYTkzZC03MzViLTQ0ZTMtYjUzNi03ZTE4NjU4OWE4MWIifQ.ZTbC2Ww1Dk2zgqEVJoUd5TcSSM7_TjM7C6wWVbnCP-g' \
+  -H 'content-length: 433' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Take rock world suddenly amount risk care even.","maxScore":59,"minScore":7,"description":"General event hot media certainly give. Professional list us inside on mouth.\nEffort near room skin son interview. Card store study lawyer minute. Hit argue Democrat choice art agency artist.","estimatedTime":"3 weeks","previewFileId":"d747013d-db8b-4c34-8403-db0ac8ab6a43","createdByUserId":"1d7ba93d-735b-44e3-b536-7e186589a81b"}'

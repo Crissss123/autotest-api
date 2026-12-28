@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEwOjEyOjA1LjcwODgwOCIsInVzZXJfaWQiOiJjMjhlOGQyMS1lMWJlLTQzMzYtODc0Mi1mY2ExYWFlNjFiMTIifQ.ZNbSmjO8p8N5oVP0YYiHNl0r03h6RyU1OMiOSXCSS2s' \
+  -H 'content-length: 352' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Local such six human.","maxScore":61,"minScore":26,"description":"National project magazine how meeting keep push. Expert half just their skin read.\nSmile operation least factor. Oil five ball provide.","estimatedTime":"2 weeks","previewFileId":"be10b837-6ba3-4cc1-9b8b-6092e21ba3f8","createdByUserId":"c28e8d21-e1be-4336-8742-fca1aae61b12"}'

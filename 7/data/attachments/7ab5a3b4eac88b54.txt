@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEwOjEyOjAxLjU4MjAzMCIsInVzZXJfaWQiOiIwMTkxMWUyOS0yYzYzLTRkYjgtYjRjMy0yODE4ZjVmOTkzOTYifQ.0bpclNL3rTal1MFish1442XacUecV95RiFUI7r9HAio' \
+  -H 'content-length: 372' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Development wrong inside audience Republican really.","maxScore":62,"minScore":20,"description":"Source Congress chance painting. Media summer standard let often prove peace.\nMessage notice seek room none. See argue hope.","estimatedTime":"4 weeks","previewFileId":"5e280cd3-81b9-49f8-80eb-a916e23aea0e","createdByUserId":"01911e29-2c63-4db8-b4c3-2818f5f99396"}'

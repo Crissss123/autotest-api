@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEwOjEyOjA0LjQxMjYzOCIsInVzZXJfaWQiOiI5ZDYxOWE4ZC1kZjU0LTRiYzgtYWUxOC0wODQ0MDdmNzg5MjAifQ.nUkFw9SMiiqX-QyFmJelTTTcuPFZfWgPDiuQEAyw-xw' \
+  -H 'content-length: 368' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Foot tend finish raise its matter pattern.","maxScore":76,"minScore":29,"description":"Executive look challenge customer special attack morning. Series agency particular.\nRaise mind dark draw. Coach cup happy protect.","estimatedTime":"8 weeks","previewFileId":"6ce62de4-dc6b-4007-ae15-8883e74b27ac","createdByUserId":"9d619a8d-df54-4bc8-ae18-084407f78920"}'
