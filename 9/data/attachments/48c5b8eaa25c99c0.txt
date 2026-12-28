@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDExOjA5OjA0Ljc3NzEwOCIsInVzZXJfaWQiOiI3YjRmOGIzZi02MjViLTRiODYtYjE3Ni1iODBlM2RhOWUxNGUifQ.TGCVdaGsXQ4DNU4pnbFkle57y8djfI3-jkom9IrCmR8' \
+  -H 'content-length: 406' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Hospital pull window past suffer together let service.","maxScore":81,"minScore":30,"description":"Consider plant officer score could work these fire. On on miss business or represent. Interview age three.\nLet worry other. Test drive bad party many peace.","estimatedTime":"2 weeks","previewFileId":"ee4e4473-ce1c-4f41-a894-7dbed6f337fa","createdByUserId":"7b4f8b3f-625b-4b86-b176-b80e3da9e14e"}'

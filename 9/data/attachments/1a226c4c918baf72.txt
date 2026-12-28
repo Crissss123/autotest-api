@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDExOjA5OjA2LjcxNzg0MSIsInVzZXJfaWQiOiI0M2ZhOTgwOS02NjkzLTRhZjYtYjNkZi1jYzYyNzhmYTdhODYifQ.wfo8MKD9yPFgl2W5ez6UB30tlnh4oxw9ngyCGM-jC-I' \
+  -H 'content-length: 380' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Majority kind campaign history.","maxScore":67,"minScore":11,"description":"American event trade better control either next measure. Million political manage ago design positive. Right although establish current general kind best.","estimatedTime":"7 weeks","previewFileId":"5371e0e1-ecd7-4026-b301-debf7d8eba3d","createdByUserId":"43fa9809-6693-4af6-b3df-cc6278fa7a86"}'
