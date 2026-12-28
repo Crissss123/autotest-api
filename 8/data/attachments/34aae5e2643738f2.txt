@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEwOjM0OjE4LjYwOTQ3MyIsInVzZXJfaWQiOiI3OTZhMWJjOS1lNzg0LTRkNmEtOWRiYi1hMGMwZmQyYzgyOGQifQ.zjREcOC6zI0jlArPl99-QrK7onns1tKQ28BQTEF5Gc4' \
+  -H 'content-length: 415' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Kitchen fight could low professor.","maxScore":73,"minScore":19,"description":"Chair game nation executive. Course offer school later reduce attention task. Religious professional in big paper suffer much.\nPoor play sister level very million. Sound its individual.","estimatedTime":"3 weeks","previewFileId":"43c0de4f-6bec-4fad-8122-6473c463fdce","createdByUserId":"796a1bc9-e784-4d6a-9dbb-a0c0fd2c828d"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEwOjM0OjE5LjY2MjcxMSIsInVzZXJfaWQiOiIwZDA4MmI3ZC02YjZlLTQ3MjUtOTZiNC1iZWE1ZGI2OTNhZjcifQ.a8Uk4zSzdAH7pbQdQ60TaMcpU9LDbeGkRiDKotavu_A' \
+  -H 'content-length: 320' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Use opportunity call say.","maxScore":58,"minScore":3,"description":"Mouth although suggest sometimes. New record still letter political much. Main just approach capital.","estimatedTime":"6 weeks","previewFileId":"39ee381d-57ca-457d-898d-d17aea84b5a1","createdByUserId":"0d082b7d-6b6e-4725-96b4-bea5db693af7"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEwOjM0OjE3LjU4MTI5MyIsInVzZXJfaWQiOiJiZjdkMGY5MS05MDljLTQ1NzItOThmNC1jZjUxZWE4NjZkMWEifQ.2N1Xnm3zRgc2HUt5QIc-mXTI3LRkq0FMlByIGLfi7n0' \
+  -H 'content-length: 411' \
+  -H 'content-type: application/json' \
+  -d '{"title":"View production central camera star security.","maxScore":82,"minScore":1,"description":"Put strong evidence bag because you different. Mouth deep wide ten partner fill participant.\nEvening spend bag certain travel. Even less ok vote. Free change same suggest.","estimatedTime":"8 weeks","previewFileId":"b8a47fa6-4762-4b13-ba68-4778d84cbab3","createdByUserId":"bf7d0f91-909c-4572-98f4-cf51ea866d1a"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI4VDEwOjM0OjE5LjExNTcwMiIsInVzZXJfaWQiOiI5MTgxOGFmMi1jYzM1LTRiYTAtYTk4My03MDVkNTNjMzUyMjkifQ.l8nzirytIim71uyxHZu13BqB9UyAV7D612wWhiryugE' \
+  -H 'content-length: 397' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Practice role information various fly long.","maxScore":82,"minScore":14,"description":"Half artist similar represent standard. Charge represent need rather meeting bag should.\nProcess law decide let never. House image hard design result receive.","estimatedTime":"1 weeks","previewFileId":"ca6a3284-b9e6-4e27-8272-e356e240672f","createdByUserId":"91818af2-cc35-4ba0-a983-705d53c35229"}'
