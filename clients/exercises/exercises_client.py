@@ -6,6 +6,7 @@ from clients.private_http_builder import get_private_http_client,AuthenticationU
 from clients.exercises.exercises_schema import ExerciseSchema, CreateExerciseResponseSchema, \
     CreateExerciseRequestSchema, GetExerciseResponseSchema, GetExercisesQuerySchema, GetExercisesResponseSchema,UpdateExerciseRequestSchema
 from tools.routes import APIRoutes
+from clients.api_coverage import tracker
 
 
 class ExercisesClient(APIClient):
@@ -14,6 +15,7 @@ class ExercisesClient(APIClient):
     """
 
     @allure.step("Get course")
+    @tracker.track_coverage_httpx(APIRoutes.EXERCISES)
     def get_exercises_api(self, query: GetExercisesQuerySchema) -> Response:
         """
         Метод получения списка заданий для определенного курса.
@@ -24,6 +26,7 @@ class ExercisesClient(APIClient):
         return self.get(APIRoutes.EXERCISES,params=query.model_dump(by_alias=True))
 
     @allure.step("Make GET_EXERCISE_API request to {exercise_id}")
+    @tracker.track_coverage_httpx(f'{APIRoutes.EXERCISES}/{{exercise_id}}')
     def get_exercise_api(self, exercise_id: str) -> Response:
         """
         Метод получения задания по идентификатору.
@@ -34,6 +37,7 @@ class ExercisesClient(APIClient):
         return self.get(f"{APIRoutes.EXERCISES}/{exercise_id}")
 
     @allure.step("Create course")
+    @tracker.track_coverage_httpx({APIRoutes.EXERCISES)
     def create_exercise_api(self, request: CreateExerciseRequestSchema) -> Response:
         """
         Метод создания задания.
@@ -45,6 +49,7 @@ class ExercisesClient(APIClient):
         return self.post(APIRoutes.EXERCISES, json=request.model_dump(by_alias=True))
 
     @allure.step("Make UPDATE_EXERCISE_API request to {exercise_id}")
+    @tracker.track_coverage_httpx(f'{APIRoutes.EXERCISES}/{{exercise_id}}')
     def update_exercise_api(self, exercise_id: str, request: UpdateExerciseRequestSchema) -> Response:
         """
         Метод обновления задания по идентификатору.
@@ -57,6 +62,7 @@ class ExercisesClient(APIClient):
         return self.patch(f"{APIRoutes.EXERCISES}/{exercise_id}", json=request.model_dump(by_alias=True, exclude_none=True))
 
     @allure.step("Make DELETE_EXERCISE_API request to {exercise_id}")
+    @tracker.track_coverage_httpx(f'{APIRoutes.EXERCISES}/{{exercise_id}}')
     def delete_exercise_api(self, exercise_id: str) -> Response:
         """
         Метод удаления задания по идентификатору.
