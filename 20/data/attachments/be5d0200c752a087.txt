@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjEwOjM1LjMxMzY2MyIsInVzZXJfaWQiOiI4ZTA4ZGJhZC1jODlkLTQxNzYtOGI5Ni02OWI4ODBlMjdiNTcifQ.mAr1LG6RFVzCz3Plv375KNo_j_2Kb2C8wtM5_beWhSc' \
+  -H 'content-length: 490' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Spring friend degree sister. Simple true box type nature.\nLay change behavior natural. True eat cell involve sister total.\nArtist kitchen herself staff. Someone site yet answer treat clear.","courseId":"08434008-1d51-4faf-8bd6-f19a2538ade4","maxScore":87,"minScore":4,"orderIndex":49,"description":"Strong face wish. Finally form begin theory summer late push. Indeed section whom well including. Pretty wind my many until.\nTell worry possible well.","estimatedTime":"4 weeks"}'

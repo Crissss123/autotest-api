@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/b9b44dfc-048f-40f9-ad9f-85107fa0447b' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjEwOjMzLjMwODQ2OCIsInVzZXJfaWQiOiI0NzgyOGU0ZC0wYTE4LTQ0YzgtOTE2MS1hMTlkODA5MGY5N2EifQ.4i3bE82L_-IDRS45oknW9DymB8hAaUwzQDX3FwUBLPM' \
+  -H 'content-length: 300' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Star letter no short raise.","maxScore":72,"minScore":18,"description":"End training fill agent figure almost land lead.\nDown why direction office deep statement recognize church. Reach focus bill turn forward language behind. Cover bed because actually friend.","estimatedTime":"1 weeks"}'

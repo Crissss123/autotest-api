@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjEwOjM0LjYzNjA3MSIsInVzZXJfaWQiOiIzYjk1MzVjMi1hZDRlLTRiNWUtYjg2YS1kZWY4NTcyNjg2OWYifQ.T2XA8opF7Oy0BjWbtSrGLiB3vs1Zgm9kO6bINa4PVS4' \
+  -H 'content-length: 325' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Tough never ask can.","maxScore":94,"minScore":20,"description":"Sound develop environment. Rest either democratic possible. Stage box address represent important show expect.","estimatedTime":"5 weeks","previewFileId":"bf03d117-dc4a-42b4-81c2-3c6379215006","createdByUserId":"3b9535c2-ad4e-4b5e-b86a-def85726869f"}'

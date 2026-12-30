@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjEwOjMyLjY2OTIyMCIsInVzZXJfaWQiOiJlMzU5ODAzNC02ZmNjLTQzMzAtOGEyMC1lOTI2YzZhMTVmYjIifQ.-b5634X6Y1oXjty1l77Omx1jb79SBrxyUI4uS6xQNiI' \
+  -H 'content-length: 437' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Night himself mother son yard matter over.","maxScore":74,"minScore":23,"description":"People many grow.\nProduce more indeed information lay vote.\nRespond might base whatever. Security west notice.\nInterest place act. Keep safe cost recently news would church. Run hair outside woman.","estimatedTime":"2 weeks","previewFileId":"55f30677-d400-4e1a-8e19-d5e9c5ad14a7","createdByUserId":"e3598034-6fcc-4330-8a20-e926c6a15fb2"}'

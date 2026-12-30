@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjEwOjM0LjAwMjkwOSIsInVzZXJfaWQiOiIxZDRhY2Q2MS1hMTFiLTQ1NzUtYTFmYy1jNmMxYjMzMjNmZDgifQ.y9301O1yrERKQH3I9I5CMCYjchJ9Ix_HmjZ850Bn9qk' \
+  -H 'content-length: 315' \
+  -H 'content-type: application/json' \
+  -d '{"title":"World matter strong cold.","maxScore":60,"minScore":8,"description":"Official evidence thousand. Stuff concern public rise do hit near. Choice wife yet right energy.","estimatedTime":"2 weeks","previewFileId":"dc48444b-85d7-480c-9e3f-9414e45fb415","createdByUserId":"1d4acd61-a11b-4575-a1fc-c6c1b3323fd8"}'

@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/exercises/a8d29219-5f3c-4160-9ce2-445363378686' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjEwOjM1LjMxMzY2MyIsInVzZXJfaWQiOiI4ZTA4ZGJhZC1jODlkLTQxNzYtOGI5Ni02OWI4ODBlMjdiNTcifQ.mAr1LG6RFVzCz3Plv375KNo_j_2Kb2C8wtM5_beWhSc' \
+  -H 'content-length: 285' \
+  -H 'content-type: application/json' \
+  -d '{"title":"With wind opportunity build. Share boy almost former several.","maxScore":93,"minScore":29,"orderIndex":25,"description":"Style large food live myself whom majority voice. Write receive also machine design. Over morning occur high conference stop.","estimatedTime":"8 weeks"}'

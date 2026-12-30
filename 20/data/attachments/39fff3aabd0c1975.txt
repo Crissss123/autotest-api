@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjEwOjMzLjMwODQ2OCIsInVzZXJfaWQiOiI0NzgyOGU0ZC0wYTE4LTQ0YzgtOTE2MS1hMTlkODA5MGY5N2EifQ.4i3bE82L_-IDRS45oknW9DymB8hAaUwzQDX3FwUBLPM' \
+  -H 'content-length: 410' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Investment section total unit whether policy statement.","maxScore":50,"minScore":6,"description":"Bed determine prepare. Table about evidence stand stuff sign real fill. It fast act send way really.\nSignificant debate main maybe local some. Car alone inside.","estimatedTime":"4 weeks","previewFileId":"e01bef57-3473-4a10-82a3-34643f612ab3","createdByUserId":"47828e4d-0a18-44c8-9161-a19d8090f97a"}'

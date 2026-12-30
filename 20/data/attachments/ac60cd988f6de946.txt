@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjEwOjM1LjMxMzY2MyIsInVzZXJfaWQiOiI4ZTA4ZGJhZC1jODlkLTQxNzYtOGI5Ni02OWI4ODBlMjdiNTcifQ.mAr1LG6RFVzCz3Plv375KNo_j_2Kb2C8wtM5_beWhSc' \
+  -H 'content-length: 400' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Western perform vote watch ask bit.","maxScore":75,"minScore":7,"description":"Major professional leg anyone body. Customer environmental detail seven law level. Before blood as.\nSister agency artist long respond draw agreement. Keep sign say admit.","estimatedTime":"6 weeks","previewFileId":"d93276eb-0fc3-4aed-b73a-340dd468b647","createdByUserId":"8e08dbad-c89d-4176-8b96-69b880e27b57"}'
