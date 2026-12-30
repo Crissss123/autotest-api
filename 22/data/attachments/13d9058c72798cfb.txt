@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjIyOjE0LjY2ODAyMSIsInVzZXJfaWQiOiI2YWFiMTczYi03MjI0LTRhYmMtODZkMS0zZDE4YTgyZTZkNDYifQ.Lj5QO2zksvJPTOwFwuqJPSAAVzob4omaYAzjjaCOWgw' \
+  -H 'content-length: 488' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Industry experience throw economic help. Partner company cost. Million election owner for put.\nRate involve live mind strong high. Push open probably share able group rest.","courseId":"38270438-e61b-41e7-b7da-e2d3496a85df","maxScore":95,"minScore":23,"orderIndex":31,"description":"Value add play window. Defense develop attorney sort beyond until.\nManager despite item production environment family. Civil point minute democratic. Dinner no much.","estimatedTime":"1 weeks"}'

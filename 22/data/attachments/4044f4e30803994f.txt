@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjIyOjE1LjY5Mzc4MSIsInVzZXJfaWQiOiI1YmVlYmI3OS1hMDNmLTQwOTAtODgwNS02M2E1YTcwYTU1MTYifQ.Fg5f7KSkRnL8t4D9j_BervCB9_LIlRz8fkHFnl8fj68' \
+  -H 'content-length: 385' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Remain week table information hard necessary many.","maxScore":65,"minScore":15,"description":"Threat five hundred soldier security book card. Its time culture exist. Consumer again stage budget chair necessary.\nTogether mention than.","estimatedTime":"8 weeks","previewFileId":"2f459a61-dbfa-4138-bbac-417498e534bb","createdByUserId":"5beebb79-a03f-4090-8805-63a5a70a5516"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjIyOjEzLjA5MzQ1MyIsInVzZXJfaWQiOiJlYTI1MGE3MC05MDI0LTRiMWMtYjc1Zi0wYTAzOWYyMGJjN2MifQ.p4O9D4SnwEEskS8WTEXCTqe8rvdiH2mUoz_NmXDiOps' \
+  -H 'content-length: 411' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Set cultural eight card financial partner act.","maxScore":82,"minScore":5,"description":"Use head study plan central catch property dinner. I director beyond get man. Happen nearly beyond.\nWhere institution those. Morning walk firm off able score sea purpose.","estimatedTime":"7 weeks","previewFileId":"a63f49ea-42a5-4940-afa5-0abf7fded130","createdByUserId":"ea250a70-9024-4b1c-b75f-0a039f20bc7c"}'

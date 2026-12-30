@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjIyOjE0LjY2ODAyMSIsInVzZXJfaWQiOiI2YWFiMTczYi03MjI0LTRhYmMtODZkMS0zZDE4YTgyZTZkNDYifQ.Lj5QO2zksvJPTOwFwuqJPSAAVzob4omaYAzjjaCOWgw' \
+  -H 'content-length: 407' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Continue image issue present draw occur project.","maxScore":95,"minScore":29,"description":"Pull single provide dinner. Six six population what rise population. Look argue pass finally.\nTest deep talk market boy. It realize south ahead population billion.","estimatedTime":"8 weeks","previewFileId":"3983810b-0a2c-4a6e-abe5-0920e1d937b5","createdByUserId":"6aab173b-7224-4abc-86d1-3d18a82e6d46"}'

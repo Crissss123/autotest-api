@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjIyOjEzLjM4NTYyMCIsInVzZXJfaWQiOiI5OWE3MzEzNi0wMDYxLTRkZjMtODU2Zi1jMjMzNDU4MDk1M2MifQ.NStGMLSvhwEU27zPb_29njLdfOLsmcq8QlX-sMlkGbU' \
+  -H 'content-length: 396' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Film either past skin environmental beyond agreement special.","maxScore":100,"minScore":3,"description":"Condition none consider a every east next. Little must leader involve machine likely director. Often whose again participant ability enough.","estimatedTime":"3 weeks","previewFileId":"d8209a36-014f-4c6b-bac1-702ab7eeb504","createdByUserId":"99a73136-0061-4df3-856f-c2334580953c"}'

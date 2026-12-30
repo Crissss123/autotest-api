@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjIyOjE0LjM3NTE1MyIsInVzZXJfaWQiOiJjMzIxYmNhYy1jNTc4LTQ1YTItOWZjYy02MTkxNTllYWU2OWMifQ.vVmzPvcOc5g1wtiBbSk0xkIVRyfPdEwsajkh_Hj138s' \
+  -H 'content-length: 394' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Sister establish boy treat young.","maxScore":98,"minScore":17,"description":"System thought big behavior piece. Billion employee wonder force process.\nInclude relate they story stand never. Low cause animal together foreign choice president.","estimatedTime":"10 weeks","previewFileId":"a52503a0-8a91-4f7c-b42c-5dca97bedfc0","createdByUserId":"c321bcac-c578-45a2-9fcc-619159eae69c"}'

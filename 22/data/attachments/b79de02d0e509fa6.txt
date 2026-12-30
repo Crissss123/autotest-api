@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/cb72fe6b-c0cd-4706-adfe-7820e7bdf406' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjIyOjExLjUxODYwMiIsInVzZXJfaWQiOiIzNWU2MWY1OC1mNjJkLTQ3NzgtYjc1NS04ZTE2N2ZhNDVlYjUifQ.zeXjvqkWp4kcPpaLlpyO69uz_y64fecaTC77LQQ1u3E' \
+  -H 'content-length: 272' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Certain however center dark career author population.","maxScore":51,"minScore":30,"description":"Piece those effect step. Record series gas herself. Still top full protect case should federal sing.\nCertainly animal chance operation.","estimatedTime":"8 weeks"}'

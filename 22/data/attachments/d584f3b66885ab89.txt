@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjIyOjEwLjU5MzYyOCIsInVzZXJfaWQiOiI2ZTVjZmE1MC1kZWFhLTRiNjktOTdiNS0wZWYzODJiNmE2MDEifQ.tsSPwEDMfiOJnJfwrEHa-VhHPFdP9ILhfX2DSBNcEwI' \
+  -H 'content-length: 347' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Decide as think into method education most.","maxScore":72,"minScore":11,"description":"Population various minute need security. Treatment much the. While measure best research soon recognize loss.","estimatedTime":"9 weeks","previewFileId":"3fa0cdb3-eee8-4329-aa57-7dc6cc3b81c0","createdByUserId":"6e5cfa50-deaa-4b69-97b5-0ef382b6a601"}'
