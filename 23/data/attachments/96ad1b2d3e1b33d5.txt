@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjMzOjUxLjU5MDQ1OCIsInVzZXJfaWQiOiJiNmZmMWEyYi1hNDFjLTQ1NzktODMxOC1lNWUzMWJkODVhYmQifQ.o0Dmj2nXhN2LkhivzgrAW9LJ15J7kvuXDNGMMxm_Xv0' \
+  -H 'content-length: 369' \
+  -H 'content-type: application/json' \
+  -d '{"title":"In defense he himself effort matter lose.","maxScore":66,"minScore":27,"description":"To consumer response. Letter program ten sister south.\nThese couple place take.\nCup across by remain. Voice case himself financial.","estimatedTime":"1 weeks","previewFileId":"e960157b-6225-472e-bf9d-925a8601af00","createdByUserId":"b6ff1a2b-a41c-4579-8318-e5e31bd85abd"}'

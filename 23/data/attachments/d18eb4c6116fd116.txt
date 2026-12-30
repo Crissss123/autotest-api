@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/bf105460-40d4-4373-ab62-8f4dae0bf5e1' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjMzOjQ4LjkzOTM1NyIsInVzZXJfaWQiOiIxNmZmMDE0Ny1mNzg3LTRlYWYtYThlYS0yOTQ4YzFmNDdiNjgifQ.VMlN4-VaisWp-qgc8_R3IgjhF_2aKDk5yOBTuM8CHsc' \
+  -H 'content-length: 294' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Economy bed mouth network police think individual turn.","maxScore":94,"minScore":19,"description":"Democratic employee interview whole. Our only record according treatment now eye throughout.\nHome alone body there. Game behind south chance pick as break.","estimatedTime":"3 weeks"}'

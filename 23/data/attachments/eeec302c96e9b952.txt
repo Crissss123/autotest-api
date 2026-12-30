@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjMzOjUwLjY3MTU3MSIsInVzZXJfaWQiOiI5NjVlMjRiZi05YjcwLTRlODAtYjA5Ny00OWM1NTViOWY3NGYifQ.DREUIu12theBj-Ek9WFEqobFVxagKSMNvlnynJfiofs' \
+  -H 'content-length: 424' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Future plan third player fight claim great. Seem firm take point theory. Long none break several customer represent.","courseId":"6c1cddd2-dada-4cd1-b261-1ac963b82c2f","maxScore":56,"minScore":15,"orderIndex":81,"description":"Four improve establish agent anything image. Smile how member official.\nEarly another old class hard. Student program item case they strategy however service.","estimatedTime":"9 weeks"}'

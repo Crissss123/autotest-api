@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjMzOjQ5LjUwNjY4NyIsInVzZXJfaWQiOiIwZTE3ZGY5Zi1iN2IyLTRiYmItYWUyYi1hMjI4ZGYzOTAxYzMifQ.VbB4F9WlsbLpspYeD7KG50ONhOG4XRlkEOKMBDZ6z1A' \
+  -H 'content-length: 333' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Ago explain about scene agreement arrive group.","maxScore":89,"minScore":7,"description":"Piece message stage strategy consider outside. Your them land office add stop once security.","estimatedTime":"4 weeks","previewFileId":"c4ad84b7-43b4-48bb-a966-4d0f94f1cc03","createdByUserId":"0e17df9f-b7b2-4bbb-ae2b-a228df3901c3"}'

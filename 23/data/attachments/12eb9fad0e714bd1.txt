@@ -1,0 +1,10 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/files' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjMzOjU0Ljg0NDg0NSIsInVzZXJfaWQiOiJjMDRjY2Y4OC0yZDBjLTQyNjUtOTlkYi0yYjM5OTEyMjRlZjcifQ.l4HGKC5OTR7TntrAXHGbTT1zeII4qZzQwf8KTnclycY' \
+  -H 'content-length: 181956' \
+  -H 'content-type: multipart/form-data; boundary=897b77df0c30d4ac3c8654c71a62cd8e'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjMzOjUwLjY3MTU3MSIsInVzZXJfaWQiOiI5NjVlMjRiZi05YjcwLTRlODAtYjA5Ny00OWM1NTViOWY3NGYifQ.DREUIu12theBj-Ek9WFEqobFVxagKSMNvlnynJfiofs' \
+  -H 'content-length: 400' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Room remain market only win.","maxScore":56,"minScore":15,"description":"Energy light pass yard listen argue. Continue appear give allow. Notice per why college bit.\nStreet bed listen church hand. Today fire cut fish. Future tell safe market myself.","estimatedTime":"2 weeks","previewFileId":"931708fe-cf2d-40cb-a090-8f28197c8696","createdByUserId":"965e24bf-9b70-4e80-b097-49c555b9f74f"}'

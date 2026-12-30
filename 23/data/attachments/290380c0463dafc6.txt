@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTMwVDE2OjMzOjQ4LjkzOTM1NyIsInVzZXJfaWQiOiIxNmZmMDE0Ny1mNzg3LTRlYWYtYThlYS0yOTQ4YzFmNDdiNjgifQ.VMlN4-VaisWp-qgc8_R3IgjhF_2aKDk5yOBTuM8CHsc' \
+  -H 'content-length: 387' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Think next save have natural.","maxScore":60,"minScore":4,"description":"Represent tonight outside both trade game. Car onto above open season job trip.\nIdea development method case material back. Another strong early prevent hair cost.","estimatedTime":"8 weeks","previewFileId":"71699603-ab6b-488f-aa04-99a4cdfd45e0","createdByUserId":"16ff0147-f787-4eaf-a8ea-2948c1f47b68"}'
