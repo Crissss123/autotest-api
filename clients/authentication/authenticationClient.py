@@ -1,9 +1,11 @@
 import allure
 from httpx import Response
-
+from clients.api_coverage import tracker
 from clients.api_client import APIClient
 from clients.public_http_builder import get_public_http_client
 from clients.authentication.authentication_schema  import LoginRequestSchema,LoginResponseSchema,RefreshRequestSchema,TokenSchema
+from tools.routes import APIRoutes
+
 
 class AuthenticationClient(APIClient):
     """
@@ -11,6 +13,7 @@ class AuthenticationClient(APIClient):
     """
 
     @allure.step("Authenticate user")
+    @tracker.track_coverage_httpx(f"{APIRoutes.AUTHENTICATION}/login")
     def login_api(self, request: LoginRequestSchema) -> Response:
         """
         Метод выполняет аутентификацию пользователя.
@@ -19,13 +22,14 @@ class AuthenticationClient(APIClient):
         :return: Ответ от сервера в виде объекта httpx.Response
         """
         return self.post(
-            "/api/v1/authentication/login",
+            f"{APIRoutes.AUTHENTICATION}/login",
             # Сериализуем модель в словарь с использованием alias
             json=request.model_dump(by_alias=True)
         )
 
     @allure.step("Refresh authentication token")
-    def refresh_api(self, request: LoginResponseSchema) -> Response:
+    @tracker.track_coverage_httpx(f"{APIRoutes.AUTHENTICATION}/refresh")
+    def refresh_api(self, request: RefreshRequestSchema) -> Response:
         """
         Метод обновляет токен авторизации.
 
@@ -33,7 +37,7 @@ class AuthenticationClient(APIClient):
         :return: Ответ от сервера в виде объекта httpx.Response
         """
         return self.post(
-            "/api/v1/authentication/refresh",
+            f"{APIRoutes.AUTHENTICATION}/refresh",
             # Сериализуем модель в словарь с использованием alias
             json=request.model_dump(by_alias=True)
         )
